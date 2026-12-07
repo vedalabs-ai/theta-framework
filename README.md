@@ -1,0 +1,53 @@
+# The Theta Framework
+
+## The claim, in three sentences
+
+Theta (θ) is pure static potential — no wavelength, no mass, no properties — prior to time and space, and its self-movement, called enturbulation, gives rise first to randomity and then to mathematics, which structures physics. Reality is therefore a game, defined by freedoms (quantum possibilities), barriers (conservation laws, light speed, Pauli exclusion) and purposes (entropy gradients, survival imperatives), played so that a unified consciousness can experience and know itself in differentiated form. The answer to "why is there a game at all?" is: to play.
+
+## Status — please read this before citing or sharing
+
+- **This is a preprint, not peer-reviewed work, and not a proof.**
+- It is a **metaphysical framework**. The main manuscript contains **no equations, no derivations, no data, no simulation, and no falsifiable prediction** that a laboratory experiment could test.
+- Its three "predictions" (in §7.4 of the manuscript) are indirect implications, not testable predictions: that the cosmological-constant problem is a category error (no number is predicted), that physicalist reduction of consciousness will remain permanently incomplete, and that alternative constants, if discoverable, would not support stable exploratory consciousness.
+- The central mechanism, enturbulation, is **defined as axiomatic** in the manuscript — it is not derived from anything more fundamental. A reader who wants a mechanism in the usual scientific sense will not find one here.
+- The author is an independent scholar, not an academic physicist. This repository is published as a working preprint, open for criticism, not as a proven theory of everything.
+
+## What would change the author's mind
+
+The author invites falsification and revision. In particular, this framework would have to be abandoned or substantially revised if:
+
+1. A concrete, quantitative derivation were shown to be impossible in principle from the proposed starting point — i.e. if the spectral-triple formalisation sketched in the project notes (Theta as a spectral triple, enturbulation as modular flow) cannot be carried out for even one concrete model, or produces nothing that differs from standard physics.
+2. Consciousness were shown to be fully reducible to physical processes in a way that leaves no explanatory remainder — a completed physicalist account of subjective experience, with a tested mechanism.
+3. A competing framework explained the same phenomena (quantum statistics, fine-tuning, the hard problem, the effectiveness of mathematics) with fewer assumptions and at least one testable prediction that succeeded where this framework predicts nothing.
+
+Conversely, what would strengthen it is the work named in `PREP_NOTES.md`: one concrete model, one calculation, one quantitative prediction that differs from standard physics.
+
+## Contents
+
+| File | What it is |
+| --- | --- |
+| `manuscript.md` | The main manuscript: *THE THETA FRAMEWORK: Static Potential, Enturbulation, and the Unified Game of Reality* (~5,700 words including front matter and references). Converted to Markdown from the author's Google Doc "ArXiv Copy of THE THETA FRAMEWORK" (December 2026). Abstract, §§1–8, references (36), and appendix table of core concepts. |
+| `essay.md` | *The Unified Game of Reality: Why Consciousness Created Physics* (~2,300 words) — the same ideas in non-technical, layman language. Prologue, Parts I–X, Epilogue and Afterword. This is the most readable piece in the repository. |
+| `README.md` | This file. |
+| `PREP_NOTES.md` | What was changed when preparing this preprint from the Google Docs, and what was left unresolved. |
+| `LICENSE` | CC BY 4.0 — you may share and adapt this work with attribution. |
+
+## How to cite
+
+> Sadeh, D. (2026). *The Theta Framework: Static Potential, Enturbulation, and the Unified Game of Reality*. Preprint. https://github.com/vedalabs-ai/theta-framework
+
+A Zenodo DOI will be added here once one is minted, so the preprint has a stable, citable identifier.
+
+## Author
+
+**Daniel Sadeh** — Independent Scholar, Clearwater, FL
+danielsadeh@gmail.com — ORCID: 0009-0002-3629-2669
+
+December 2026.
+
+## What is NOT in this repository
+
+- No arXiv endorsement request or endorsement code. An endorsement file existed in the author's working folder; it is deliberately excluded — it contained a live endorsement code and must never be published.
+- No journal cover letters, submission letters, or placeholder documents.
+- No duplicate versions of the manuscript. Earlier drafts (V1, "Different parts none complete", the Hebrew draft) were not included; the arXiv copy was chosen as the single canonical manuscript.
+- No equations, data, or code beyond what is in the manuscript. There is no simulation or dataset to reproduce yet — that is the open work described above.
