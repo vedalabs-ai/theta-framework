@@ -1,5 +1,9 @@
 # The Theta Framework
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24913855.svg)](https://doi.org/10.5281/zenodo.24913855)
+
+DOI (v1.0.0): https://doi.org/10.5281/zenodo.24913855 — Concept DOI (all versions): https://doi.org/10.5281/zenodo.24913854 — Zenodo record: https://zenodo.org/records/24913855
+
 ## The claim, in three sentences
 
 Theta (θ) is pure static potential — no wavelength, no mass, no properties — prior to time and space, and its self-movement, called enturbulation, gives rise first to randomity and then to mathematics, which structures physics. Reality is therefore a game, defined by freedoms (quantum possibilities), barriers (conservation laws, light speed, Pauli exclusion) and purposes (entropy gradients, survival imperatives), played so that a unified consciousness can experience and know itself in differentiated form. The answer to "why is there a game at all?" is: to play.
@@ -34,9 +38,9 @@ Conversely, what would strengthen it is the work named in `PREP_NOTES.md`: one c
 
 ## How to cite
 
-> Sadeh, D. (2026). *The Theta Framework: Static Potential, Enturbulation, and the Unified Game of Reality*. Preprint. https://github.com/vedalabs-ai/theta-framework
+> Sadeh, D. (2026). *The Theta Framework: Static Potential, Enturbulation, and the Unified Game of Reality*. Preprint, v1.0.0. https://doi.org/10.5281/zenodo.24913855
 
-A Zenodo DOI will be added here once one is minted, so the preprint has a stable, citable identifier.
+Zenodo record: https://zenodo.org/records/24913855 — Concept DOI (always resolves to the latest version): https://doi.org/10.5281/zenodo.24913854
 
 ## Author
 
