@@ -1,8 +1,8 @@
 # The Theta Framework
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24913855.svg)](https://doi.org/10.5281/zenodo.24913855)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24917413.svg)](https://doi.org/10.5281/zenodo.24917413)
 
-DOI (v1.0.0): https://doi.org/10.5281/zenodo.24913855 — Concept DOI (all versions): https://doi.org/10.5281/zenodo.24913854 — Zenodo record: https://zenodo.org/records/24913855
+DOI (v1.1.0): https://doi.org/10.5281/zenodo.24917413 — DOI (v1.0.0): https://doi.org/10.5281/zenodo.24913855 — Concept DOI (all versions): https://doi.org/10.5281/zenodo.24913854 — Zenodo record: https://zenodo.org/records/24917413
 
 ## v1.1.0 — what changed (7 December 2026)
 
@@ -39,7 +39,7 @@ supplement frames the work as premise A (structural, proved
 conditionally), premise B (SM Higgs, falsified), premise C
 (cosmological / enturbulation / consciousness, not proved).
 
-The v1.1.0 version DOI will be added here once Zenodo mints it;
+The v1.1.0 version DOI is https://doi.org/10.5281/zenodo.24917413;
 the concept DOI above always resolves to the latest version.
 
 ## The claim, in three sentences
@@ -77,9 +77,9 @@ Conversely, what would strengthen it is the work named in `PREP_NOTES.md`: one c
 
 ## How to cite
 
-> Sadeh, D. (2026). *The Theta Framework: Static Potential, Enturbulation, and the Unified Game of Reality*. Preprint, v1.1.0. https://doi.org/10.5281/zenodo.24913855 (v1.0.0 DOI; v1.1.0 DOI to be added once Zenodo mints it)
+> Sadeh, D. (2026). *The Theta Framework: Static Potential, Enturbulation, and the Unified Game of Reality*. Preprint, v1.1.0. https://doi.org/10.5281/zenodo.24917413
 
-Zenodo record: https://zenodo.org/records/24913855 — Concept DOI (always resolves to the latest version): https://doi.org/10.5281/zenodo.24913854
+Zenodo record: https://zenodo.org/records/24917413 — Concept DOI (always resolves to the latest version): https://doi.org/10.5281/zenodo.24913854
 
 Earlier citation (v1.0.0): Sadeh, D. (2026). *The Theta Framework*. Preprint, v1.0.0. https://doi.org/10.5281/zenodo.24913855
 
