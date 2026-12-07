@@ -4,6 +4,44 @@
 
 DOI (v1.0.0): https://doi.org/10.5281/zenodo.24913855 — Concept DOI (all versions): https://doi.org/10.5281/zenodo.24913854 — Zenodo record: https://zenodo.org/records/24913855
 
+## v1.1.0 — what changed (7 December 2026)
+
+**The v1.0 manuscript (`manuscript.md`) and essay (`essay.md`) are unchanged.**
+v1.1.0 adds one new file, `spectral-triple-supplement.md`, a self-contained
+summary of the spectral-triple calculations carried out after v1.0.0.
+It is honest about what those calculations found — including negative
+results:
+
+- A finite, strictly 4D θ = 1/6 $M_6(\mathbb{C})$ clock-and-shift model
+  in which a θ-dependent Yukawa coupling can be built, with exact
+  $a_2$/$a_4$ coefficients and a θ = p/q table — labelled explicitly
+  as a **conditional toy model**, with the α = 1/2 variational
+  selection of $Y_{\mathrm{int}}$ and its assumptions stated plainly.
+- The $O(\varepsilon^2)$ ensemble test: **enhancement, not suppression**,
+  $\approx +37(\varepsilon\sigma)^2/\Lambda^4$.
+- The Standard Model test as a **negative result**: canonical
+  normalisation cancels a uniform $\cos(\pi\theta)$ from
+  $\lambda_{\mathrm{phys}}$ and $m_{\mathrm{phys}}^2$; the RGE scan
+  over all $p/q$, $q \le 12$, gives $m_H = 160$–$168$ GeV, and no
+  $p/q$ hits $125.25$ GeV without a singlet σ — the minimal
+  θ-twisted SM without σ is **falsified** on that test.
+- A conformal benchmark (Theorem 4.1, Jensen barrier
+  $\mathbb{E}[\sigma] \le -69.08$ for a $10^{-120}$ suppression) and a
+  finite-cutoff $\mathbb{T}^4$ experiment: $\mathcal{R}(q,\Lambda) \ge 1$
+  at every $(q,\Lambda)$ probed, no dip below 1, no finite-Λ suppression.
+- An explicit "Retired claims" section: the $10^{-120}$ suppression,
+  the Qiskit Theta-Pulse script as a spectral-action test, the toy raw
+  shifts as physical predictions, and "θ fixes the Higgs mass".
+
+v1.1.0 does **not** claim that θ fixes the Higgs mass, that Theta
+predicts $Y_{\mathrm{int}}$, or that suppression is revived. The
+supplement frames the work as premise A (structural, proved
+conditionally), premise B (SM Higgs, falsified), premise C
+(cosmological / enturbulation / consciousness, not proved).
+
+The v1.1.0 version DOI will be added here once Zenodo mints it;
+the concept DOI above always resolves to the latest version.
+
 ## The claim, in three sentences
 
 Theta (θ) is pure static potential — no wavelength, no mass, no properties — prior to time and space, and its self-movement, called enturbulation, gives rise first to randomity and then to mathematics, which structures physics. Reality is therefore a game, defined by freedoms (quantum possibilities), barriers (conservation laws, light speed, Pauli exclusion) and purposes (entropy gradients, survival imperatives), played so that a unified consciousness can experience and know itself in differentiated form. The answer to "why is there a game at all?" is: to play.
@@ -33,14 +71,17 @@ Conversely, what would strengthen it is the work named in `PREP_NOTES.md`: one c
 | `manuscript.md` | The main manuscript: *THE THETA FRAMEWORK: Static Potential, Enturbulation, and the Unified Game of Reality* (~5,700 words including front matter and references). Converted to Markdown from the author's Google Doc "ArXiv Copy of THE THETA FRAMEWORK" (December 2026). Abstract, §§1–8, references (36), and appendix table of core concepts. |
 | `essay.md` | *The Unified Game of Reality: Why Consciousness Created Physics* (~2,300 words) — the same ideas in non-technical, layman language. Prologue, Parts I–X, Epilogue and Afterword. This is the most readable piece in the repository. |
 | `README.md` | This file. |
+| `spectral-triple-supplement.md` | **New in v1.1.0.** Spectral-triple supplement: finite θ = 1/6 $M_6(\mathbb{C})$ model, α = 1/2 variational selection, $O(\varepsilon^2)$ ensemble test (enhancement, not suppression), Standard Model RGE test (negative result — minimal θ-twisted SM without σ falsified on the Higgs-mass test), conformal benchmark and Theorem 4.1, finite-cutoff $\mathbb{T}^4$ experiment, retired claims, and premise framing A/B/C. |
 | `PREP_NOTES.md` | What was changed when preparing this preprint from the Google Docs, and what was left unresolved. |
 | `LICENSE` | CC BY 4.0 — you may share and adapt this work with attribution. |
 
 ## How to cite
 
-> Sadeh, D. (2026). *The Theta Framework: Static Potential, Enturbulation, and the Unified Game of Reality*. Preprint, v1.0.0. https://doi.org/10.5281/zenodo.24913855
+> Sadeh, D. (2026). *The Theta Framework: Static Potential, Enturbulation, and the Unified Game of Reality*. Preprint, v1.1.0. https://doi.org/10.5281/zenodo.24913855 (v1.0.0 DOI; v1.1.0 DOI to be added once Zenodo mints it)
 
 Zenodo record: https://zenodo.org/records/24913855 — Concept DOI (always resolves to the latest version): https://doi.org/10.5281/zenodo.24913854
+
+Earlier citation (v1.0.0): Sadeh, D. (2026). *The Theta Framework*. Preprint, v1.0.0. https://doi.org/10.5281/zenodo.24913855
 
 ## Author
 
