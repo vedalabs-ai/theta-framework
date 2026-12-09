@@ -4,6 +4,40 @@
 
 DOI (v1.1.0): https://doi.org/10.5281/zenodo.24917413 — DOI (v1.0.0): https://doi.org/10.5281/zenodo.24913855 — Concept DOI (all versions): https://doi.org/10.5281/zenodo.24913854 — Zenodo record: https://zenodo.org/records/24917413
 
+## v1.3.1 — what changed (9 December 2026)
+
+**Two more working notes added, with their check scripts and data.**
+Everything in v1.3.0 is unchanged. v1.3.1 adds:
+
+- `note-iii-enumeration.md` — *Note III: an enumeration of
+  finite-spectral-triple multiplicity structures*. All multiplicity
+  structures over algebras built from ℂ and M₂(ℂ) summands (total
+  size ≤ 4) admitting an even grading and KO-6 with a connected
+  Krajewski diagram are enumerated and then filtered by
+  non-degeneracy and Poincaré duality. The two axioms do real work:
+  they exclude every odd-sized algebra outright and cut the space
+  by a factor of ~5,000 — in the minimal range (multiplicities
+  0/1) exactly two classes survive, both on ℂ⁴, one of them
+  unimodular. But they do not select a unique structure: with
+  multiplicities up to 2, 496 classes remain. Notably, the chain
+  model of Notes I–II itself **fails Poincaré duality** for every
+  one of its gradings, so the standard selection axiom excludes
+  the model this programme has been studying. The enumeration
+  script is `note-iii-enumeration-check.py`; its full output data
+  is `note-iii-results.json`.
+- `viewpoint-space-note.md` — *The Viewpoint Space of the
+  Two-Sector Model*: the pure-state ("viewpoint") geometry of the
+  Note I model — spectral distances between states of
+  M₂(ℂ) ⊕ M₂(ℂ), the leaf (finite-slice) structure of the state
+  space, and cross-sector state distances. It is published as
+  what the note itself says it is: a careful sideways step, not
+  progress toward the premise. Its triple is a *complex* triple
+  (no real structure, order-one not imposed), its conventions are
+  stated at the head of its §0 — including that its κ·1₂ link is
+  not order-one-admissible in Note II's real-triple setting — and
+  its §5 (dimension) is marked as interpretive commentary, not a
+  result. Verified by `viewpoint-space-check.py`.
+
 ## v1.3.0 — what changed (9 December 2026)
 
 **Two mathematics notes added, with all their check scripts.** The
