@@ -64,7 +64,7 @@ note, source note, and reference annotations (manuscript) and title block
    (~5,700 words including front matter and references).
 7. **Nothing invented:** no equations, predictions, citations, data,
    or references were added. Claims are intact as written, including
-   the parts the review criticised (enturbulation as axiomatic,
+   the parts the review criticised (perturbation as axiomatic,
    §7.4's indirect implications, the hard-problem inversion).
 
 ### essay.md
@@ -97,7 +97,7 @@ note, source note, and reference annotations (manuscript) and title block
 
 1. **No equations, no falsifiable prediction, no data.** Unchanged —
    that is the state of the manuscript, and the README says so plainly.
-2. **Enturbulation is axiomatic by design** (§3.2). A reviewer will
+2. **Perturbation is axiomatic by design** (§3.2). A reviewer will
    call this a word, not a mechanism. No fix was attempted; fixing it
    requires new work, not editing.
 3. **Reference quality:** beyond the two downgraded sources, the
@@ -105,7 +105,7 @@ note, source note, and reference annotations (manuscript) and title block
    and an FQXi essay, and only ~15% of dated citations are from
    2020+. No references were added or removed.
 4. **The spectral-triple lead is not in the manuscript.** Doc 1 sketches
-   Theta as a spectral triple (𝒜, ℋ, D), enturbulation as modular flow,
+   Theta as a spectral triple (𝒜, ℋ, D), perturbation as modular flow,
    and physics as the spectral action — but no calculation is done
    anywhere, and none of it appears in Doc 5. If the author wants a
    physics paper, that is the work to do next: one concrete model

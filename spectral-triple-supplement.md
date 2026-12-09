@@ -10,7 +10,7 @@ Concept DOI (all versions): 10.5281/zenodo.24913854.
 
 **What this supplement is.** Between December 2026 and this version, the
 spectral-triple sketch that the discussion document behind the preprint
-proposed — Theta as a spectral triple, enturbulation as modular flow —
+proposed — Theta as a spectral triple, perturbation as modular flow —
 was carried out for concrete models, checked by explicit computation,
 and in several places refuted. This supplement is a self-contained
 summary of that work: what was computed, what the numbers are, what
@@ -78,7 +78,7 @@ Results, verified by Poisson summation and direct eigenvalue counting:
   finite internal space, which this triple lacks).
 - In 2D the Einstein tensor is identically zero and $\int R$ is
   topological (Gauss–Bonnet); "the Einstein equations emerge" cannot
-  be true of this model. The final definition of enturbulation in
+  be true of this model. The final definition of perturbation in
   the discussion document — modular flow $\sigma_t^\tau$ for the
   **trace** state — is the **identity map** ($\Delta_\tau = 1$), i.e.
   no flow at all. For a general state $\varphi$, $\sigma_t^\varphi$
@@ -660,10 +660,10 @@ not hidden (§4).
   running, without a singlet $\sigma$ field.* **Falsified on this
   test** (§4): no $p/q$ lands within 30 GeV of $125.25$ GeV; the
   largest shift in the scan is 2.82 GeV.
-- **C — Cosmological / enturbulation / consciousness mechanism.**
+- **C — Cosmological / perturbation / consciousness mechanism.**
   *A state $\varphi$, modular flow, or $\theta$-parameter explains a
   fundamental cosmological scale (like $\Lambda_{\mathrm{CC}}$) or
-  consciousness/enturbulation dynamics from the spectral action alone.*
+  consciousness/perturbation dynamics from the spectral action alone.*
   **Not proved.** The even heat-kernel coefficients $a_0, a_2, a_4$
   of a state-independent $D_A$ are $\varphi$-independent; a tracial
   state has trivial modular flow ($\sigma_t^\tau = \mathrm{id}$);

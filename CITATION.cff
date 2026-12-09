@@ -1,21 +1,21 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "The Theta Framework: Static Potential, Enturbulation, and the Unified Game of Reality"
+title: "The Theta Framework: Static Potential, Perturbation, and the Unified Game of Reality"
 authors:
   - family-names: Sadeh
     given-names: Daniel
     email: danielsadeh@gmail.com
     orcid: https://orcid.org/0009-0002-3629-2669
     affiliation: Independent Scholar, Clearwater, FL
-version: 1.1.0
-date-released: 2026-12-07
+version: 1.2.0
+date-released: 2026-12-08
 license: CC-BY-4.0
 repository-code: https://github.com/vedalabs-ai/theta-framework
-abstract: "A metaphysical preprint proposing Theta (θ), pure static potential, whose self-movement (enturbulation) gives rise to randomity, mathematics, and physics, structured as a game of freedoms, barriers, and purposes. Not peer-reviewed, not proven, no equations or falsifiable prediction yet. v1.1.0 adds a spectral-triple supplement with a finite θ-model, an O(ε²) ensemble test (enhancement, not suppression), and a Standard Model RGE test reported as a negative result."
+abstract: "A metaphysical preprint proposing Theta (θ), pure static potential, whose self-movement (perturbation) gives rise to randomity, mathematics, and physics, structured as a game of freedoms, barriers, and purposes. Not peer-reviewed, not proven, no equations or falsifiable prediction yet. v1.1.0 adds a spectral-triple supplement with a finite θ-model, an O(ε²) ensemble test (enhancement, not suppression), and a Standard Model RGE test reported as a negative result. v1.2.0 changes terminology only: 'perturbation' replaces 'enturbulation' throughout (concept unchanged)."
 keywords:
   - Theta
-  - enturbulation
+  - perturbation
   - consciousness
   - quantum foundations
   - metaphysics

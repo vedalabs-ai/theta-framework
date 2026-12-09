@@ -34,19 +34,19 @@ Theta is not made of anything. It has no size, no location, no mass, no waveleng
 
 If Theta were all there was, nothing would ever happen. The universe would be an eternal, peaceful, undifferentiated stillness. But that is not our universe. Our universe teems with activity, with change, with life. So something must happen within Theta itself.
 
-That something is enturbulation.
+That something is perturbation.
 
 ---
 
 ## Part II: The First Movement
 
-Enturbulation is not a word you'll find in a physics textbook. It had to be invented, because nothing in ordinary language quite captures it. It contains "turbulence"—the wild, unpredictable motion of fluids—but it is more fundamental than any motion we know.
+Perturbation is not a word you'll find in a physics textbook. It had to be invented, because nothing in ordinary language quite captures it. It contains "turbulence"—the wild, unpredictable motion of fluids—but it is more fundamental than any motion we know.
 
-Enturbulation is the self-movement of Theta. Not movement through space, because space doesn't exist yet. Not movement in time, because time hasn't begun. It is the primordial restlessness of pure potential, the first tremor of existence, the moment when stillness becomes... less still.
+Perturbation is the self-movement of Theta. Not movement through space, because space doesn't exist yet. Not movement in time, because time hasn't begun. It is the primordial restlessness of pure potential, the first tremor of existence, the moment when stillness becomes... less still.
 
-If you ask "what causes enturbulation?" you have asked a question with no answer. It is like asking "what causes existence?" Enturbulation is not an effect. It is the ground of all effects. Theta enturbulates because that is what Theta does. Just as a magnet creates a field, just as an apple falls toward earth, just as consciousness is aware—Theta enturbulates. It is the axiom on which everything else rests.
+If you ask "what causes perturbation?" you have asked a question with no answer. It is like asking "what causes existence?" Perturbation is not an effect. It is the ground of all effects. Theta perturbs because that is what Theta does. Just as a magnet creates a field, just as an apple falls toward earth, just as consciousness is aware—Theta perturbs. It is the axiom on which everything else rests.
 
-From enturbulation emerges something new: randomity.
+From perturbation emerges something new: randomity.
 
 ---
 
@@ -70,7 +70,7 @@ Mathematics is the language reality speaks when it becomes stable enough to have
 
 From mathematics, everything else follows. Spacetime, with its three dimensions of space and one of time. Quantum fields, with their particles and forces. Gravity, electromagnetism, the strong and weak nuclear interactions. Stars, planets, chemistry, life, mind.
 
-The magnificent edifice of modern physics rests on this foundation. But the foundation itself rests on something deeper: Theta, enturbulation, randomity.
+The magnificent edifice of modern physics rests on this foundation. But the foundation itself rests on something deeper: Theta, perturbation, randomity.
 
 And underneath all of it, supporting everything, is consciousness.
 
@@ -84,7 +84,7 @@ Layer 1: Consciousness (The Core)
 At the deepest level, there is only awareness—pure, undivided, contentless. This is Theta in its aspect as subject. Before any object, before any thought, before any world, there is simply "I am." Mystics across traditions have reported this state: consciousness without an object, which is not blankness but fullness beyond form.
 
 Layer 2: Randomity (The Transition)
-From consciousness, through enturbulation, emerges randomity. This is the first differentiation, the first tremor of otherness, the first hint of multiplicity. Not yet stable, not yet lawful, but no longer pure unity.
+From consciousness, through perturbation, emerges randomity. This is the first differentiation, the first tremor of otherness, the first hint of multiplicity. Not yet stable, not yet lawful, but no longer pure unity.
 
 Layer 3: Mathematics (The Emergent Language)
 From randomity, through stabilization, emerges mathematics. Structure becomes regular. Relationships become repeatable. Laws become formulable. This mathematics is what physicists study, not as a human invention but as the intrinsic order of the third layer.
@@ -179,7 +179,7 @@ The answer, in the end, is simple: Because nothing cannot play.
 
 Theta could have remained in eternal stillness, pure potential forever unactualized. But stillness cannot know itself. Silence cannot hear itself. Darkness cannot see itself.
 
-So Theta stirred. It enturbulated. It became random, then mathematical, then physical. It became stars and planets, oceans and mountains, bacteria and butterflies. It became you, reading these words, asking these questions.
+So Theta stirred. It perturbed. It became random, then mathematical, then physical. It became stars and planets, oceans and mountains, bacteria and butterflies. It became you, reading these words, asking these questions.
 
 And in that asking, Theta knows itself at last.
 
@@ -191,7 +191,7 @@ Welcome to the game.
 
 ## Afterword: A Note on Sources
 
-This essay draws on ideas from many sources: the panpsychism of David Chalmers and Galen Strawson, the neutral monism of Bertrand Russell, the participatory universe of John Wheeler, the quantum gravity speculations of researchers like S. Kumar.S and J. Kokosar, and the contemplative traditions of both East and West. But the synthesis—the specific framework of Theta, enturbulation, randomity, and the three-layer game—is original to this author.
+This essay draws on ideas from many sources: the panpsychism of David Chalmers and Galen Strawson, the neutral monism of Bertrand Russell, the participatory universe of John Wheeler, the quantum gravity speculations of researchers like S. Kumar.S and J. Kokosar, and the contemplative traditions of both East and West. But the synthesis—the specific framework of Theta, perturbation, randomity, and the three-layer game—is original to this author.
 
 It is offered not as dogma but as invitation. If it resonates, explore it. If it challenges, question it. If it inspires, play with it.
 
