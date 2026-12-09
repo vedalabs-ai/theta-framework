@@ -4,6 +4,64 @@
 
 DOI (v1.1.0): https://doi.org/10.5281/zenodo.24917413 — DOI (v1.0.0): https://doi.org/10.5281/zenodo.24913855 — Concept DOI (all versions): https://doi.org/10.5281/zenodo.24913854 — Zenodo record: https://zenodo.org/records/24917413
 
+## v1.3.0 — what changed (9 December 2026)
+
+**Two mathematics notes added, with all their check scripts.** The
+v1.0 manuscript, essay, and v1.1 spectral-triple supplement are
+unchanged. v1.3.0 adds the *Spectral Emergence* notes — finite-model
+mathematics that grew out of the supplement's spectral-triple work,
+published with the same honesty rules as the rest of this repository
+(derived vs. postulated labelled throughout; no physical claim is
+made for either note):
+
+- `spectral-emergence-1.md` — *Notes on a Four-Point Spectral Model:
+  Connectivity, Fluctuation Obstructions, and a Variational
+  Activation Law* (Spectral Emergence I). A four-point finite
+  spectral triple with two sectors and one coupling κ: exact
+  spectrum, traces, and spectral distance (infinite at κ = 0,
+  exactly 1/|κ| otherwise); sector-respecting algebras cannot
+  generate the link by inner fluctuations, and M₄(ℂ) can only at
+  the cost of sectors, grading, and real structure; a state-weighted
+  variational law gives an exact activation threshold, conditional
+  on a free parameter; a link-cost term stabilises the spectral
+  action's scale but provably cannot be eliminated by coupling the
+  two mechanisms. At y_A = y_B the model coincides with the
+  one-generation neutrino block of the spectral Standard Model,
+  with κ as the Majorana mass (positioning only — no physics is
+  claimed).
+- `spectral-emergence-2.md` — *Realising a Four-Point Spectral
+  Model as a Real Spectral Triple, and a No-Go for Link Generation*
+  (Spectral Emergence II). The model of Note I is realised as a
+  KO-dimension-6 real finite spectral triple in which the order-one
+  condition permits the link exactly when a mixed bimodule
+  component is present; and a no-go theorem (Theorem D) shows that
+  inner fluctuations — first order, real-structure copies, and the
+  second-order terms of the first-order-free formalism — never
+  create a link between distinct bimodule components, for matrix
+  summands as well as ℂ⁴. In this class of models the link's
+  existence is data, not an output of the dynamics.
+- `ct-sva-formulation.md` — a short companion, *Candidate Theory
+  Formulation: Spectral Connectivity & Variational Activation
+  (CT-SVA)*: the two notes' results restated as fixed axioms, with
+  explicit falsification conditions and the remaining gaps named.
+  It is a candidate formulation, not a theory.
+- The check scripts: `verification-round-1-check.py`,
+  `spectral-emergence-check.py`, `spectral-emergence-2-check.py`,
+  `spectral-emergence-3-realization-check.py`,
+  `spectral-emergence-4-matrix-summands-check.py`,
+  `spectral-higgs-mapping-check.py`,
+  `matrix-model-bridge-check.py`, and
+  `ensemble-convergence-check.py` — every number in the notes is
+  re-runnable: the notes' check scripts print ALL CHECKS PASSED,
+  and the ensemble driver reproduces the finite-cutoff T⁴
+  convergence experiment of the working notes in stages. (The
+  matrix-model bridge check records a *negative* result: the
+  four-point operator does not arise from the two-stack
+  commutator operator, and the naive distance dictionary comes
+  out inverted.)
+- `CHANGELOG.md` — the Spectral Emergence I note's version
+  history (v1–v6), moved out of the note itself.
+
 ## v1.2.0 — what changed (8 December 2026)
 
 **Terminology only.** Throughout this repository, "perturbation" replaces

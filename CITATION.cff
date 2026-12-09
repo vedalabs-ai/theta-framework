@@ -8,11 +8,11 @@ authors:
     email: danielsadeh@gmail.com
     orcid: https://orcid.org/0009-0002-3629-2669
     affiliation: Independent Scholar, Clearwater, FL
-version: 1.2.0
-date-released: 2026-12-08
+version: 1.3.0
+date-released: 2026-12-09
 license: CC-BY-4.0
 repository-code: https://github.com/vedalabs-ai/theta-framework
-abstract: "A metaphysical preprint proposing Theta (θ), pure static potential, whose self-movement (perturbation) gives rise to randomity, mathematics, and physics, structured as a game of freedoms, barriers, and purposes. Not peer-reviewed, not proven, no equations or falsifiable prediction yet. v1.1.0 adds a spectral-triple supplement with a finite θ-model, an O(ε²) ensemble test (enhancement, not suppression), and a Standard Model RGE test reported as a negative result. v1.2.0 changes terminology only: 'perturbation' replaces 'enturbulation' throughout (concept unchanged)."
+abstract: "A metaphysical preprint proposing Theta (θ), pure static potential, whose self-movement (perturbation) gives rise to randomity, mathematics, and physics, structured as a game of freedoms, barriers, and purposes. Not peer-reviewed, not proven, no equations or falsifiable prediction yet. v1.1.0 adds a spectral-triple supplement with a finite θ-model, an O(ε²) ensemble test (enhancement, not suppression), and a Standard Model RGE test reported as a negative result. v1.2.0 changes terminology only: 'perturbation' replaces 'enturbulation' throughout (concept unchanged). v1.3.0 adds the two Spectral Emergence mathematics notes (a four-point spectral model: connectivity, fluctuation obstructions, a variational activation law; its realisation as a KO-6 real spectral triple and a no-go theorem for link generation), the CT-SVA candidate-formulation companion, and all accompanying check scripts. The notes make no physical claim."
 keywords:
   - Theta
   - perturbation
